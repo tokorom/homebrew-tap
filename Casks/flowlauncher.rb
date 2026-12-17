@@ -1,6 +1,6 @@
 cask "flowlauncher" do
-  version "0.20.0"
-  sha256 "91512c6eb75a3b40be6208af5568774a7cba129d84362498d344814b19c6a49c"
+  version "0.21.0"
+  sha256 "0d0b9cde7509e4e9bf61e14feee59c5b5878bd29f72f8d53f62d9114c20f7ce2"
 
   url "https://github.com/tokorom/FlowLauncher/releases/download/#{version}/FlowLauncher-#{version}.dmg"
   name "FlowLauncher"
